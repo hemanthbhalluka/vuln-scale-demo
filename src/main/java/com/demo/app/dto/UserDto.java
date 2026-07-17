@@ -1,0 +1,1 @@
+package com.demo.app.dto; public class UserDto { public String username; public String role; }

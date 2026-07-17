@@ -1,0 +1,1 @@
+package com.demo.app.dto; public class DocumentDto { public String fileId; }

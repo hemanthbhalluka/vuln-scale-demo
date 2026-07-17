@@ -1,0 +1,1 @@
+package com.demo.app.dto; public class ProductDto { public String name; public double price; }
